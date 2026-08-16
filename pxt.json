@@ -1,0 +1,20 @@
+{
+    "name": "guitar-chord-v33-inline",
+    "version": "0.0.33",
+    "description": "Guitar chord extension for BBC micro:bit V2 with preset chords, custom 3-frequency chords, strum delay, and five PWM timbres.",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "main.ts",
+        "multitone.cpp"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "tsprj"
+}
